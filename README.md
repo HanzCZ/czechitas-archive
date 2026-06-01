@@ -24,9 +24,3 @@ a `build/` složky jsem před archivací smazal, aby repo bylo lehké.
 | 09 | [Czechitas7Retrofit](projects/09-Czechitas7Retrofit) | 2019-04-30 | Lekce 7 — Retrofit, HTTP, JSON |
 | 10 | [Czechitas8Lekce](projects/10-Czechitas8Lekce) | 2019-05-06 | Lekce 8 |
 | 11 | [CzechitasLesson9Room](projects/11-CzechitasLesson9Room) | 2019-05-17 | Lekce 9 — Room (lokální DB) |
-
-## Původní repozitáře
-
-Každý projekt měl původně samostatný repo pod `HanzCZ/<jméno>`. Po vytvoření
-tohohle archivu je můžeš v klidu archivovat nebo smazat — záleží na tobě,
-nedělal jsem to za tebe.
