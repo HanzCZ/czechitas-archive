@@ -1,0 +1,9 @@
+# Android / Gradle build artifacts (archive only — nothing here should ever build)
+**/.gradle/
+**/build/
+**/local.properties
+**/.idea/
+**/*.iml
+
+# macOS
+.DS_Store
